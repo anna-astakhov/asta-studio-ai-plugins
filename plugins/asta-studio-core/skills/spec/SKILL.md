@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Write an OpenSpec change with the studio schema asta-studio (proposal → direction → specs → design → tasks) before building new behaviour, a new screen or flow, or a refactor worth reviewing, in an iOS app or the web kit. Use when Anna says "spec", "спека", "let's plan this feature", "розпиши", after an explore session, or when start chose the Change lane. Also initialises OpenSpec in a repo that has none. Not for web client copies (they use review approvals) or quick fixes.
+description: Write an OpenSpec change with the studio schema asta-studio (proposal → direction → specs → design → tasks) before building new behaviour, a new screen or flow, or a refactor worth reviewing, in an iOS app or a client website. Use when Anna says "spec", "спека", "let's plan this feature", "розпиши", after an explore session, or when start chose the Change lane. Also initialises OpenSpec in a repo that has none. Not for quick fixes.
 ---
 
 # Spec

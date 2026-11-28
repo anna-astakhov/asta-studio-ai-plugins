@@ -7,7 +7,7 @@ Claude Code plugin marketplace for ASTA Studio. It holds the "how" of the studio
 | Plugin | For | Skills | Agents |
 |--------|-----|--------|--------|
 | [`asta-studio-core`](plugins/asta-studio-core/README.md) | Every project | `onboard`, `sync`, `start`, `explore`, `spec`, `build`, `finish`, `explain`, `save`, `kb`, `reflect`, `case-study` | `spec-critic`, `design-critic`, `code-reviewer`, `repo-scout`, `checks-runner`, `pr-shepherd`, `docs-sync`, `test-writer` |
-| [`asta-studio-web`](plugins/asta-studio-web/README.md) | Client websites (the web kit) | `client-kickoff`, `client-change`, `launch-check`, `handoff`, `promote-to-kit` | `visual-checker` |
+| [`asta-studio-web`](plugins/asta-studio-web/README.md) | Client websites | `client-kickoff`, `client-change`, `launch-check`, `handoff`, `comments-harness` | `visual-checker` |
 | [`asta-studio-ios`](plugins/asta-studio-ios/README.md) | iOS apps | `ios-setup`, `ios-preview`, `ios-release` | — |
 
 Skills are called as `/asta-studio-core:spec` and so on, but you rarely need to type them: describe what you want in Ukrainian or English and the matching skill starts. If unsure where to begin, say "почнімо" / "let's start": `asta-studio-core:start` picks the right lane. To save everything and get the latest skills, say "синхронізуй все": `asta-studio-core:sync`.

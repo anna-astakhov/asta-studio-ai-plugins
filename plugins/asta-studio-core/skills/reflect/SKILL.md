@@ -1,6 +1,6 @@
 ---
 name: reflect
-description: Short retrospective after a milestone (a finished change, a released app version, a launched client site, a hard session) that turns what happened into concrete improvements for skills, the knowledge base or the web kit. Use when Anna says "reflect", "ретро", "що покращити", "lessons learned", or when finish or handoff offers it. Also use when Claude notices the same manual step for the third time.
+description: Short retrospective after a milestone (a finished change, a released app version, a launched client site, a hard session) that turns what happened into concrete improvements for skills or the knowledge base. Use when Anna says "reflect", "ретро", "що покращити", "lessons learned", or when finish or handoff offers it. Also use when Claude notices the same manual step for the third time.
 ---
 
 # Reflect
@@ -28,7 +28,7 @@ Classify each point and propose a concrete action:
 | Missing or wrong fact | Fix the page | KB, via `asta-studio-core:kb` |
 | Repeated procedure | New or changed skill | `KB/feedback/skill-backlog.md` |
 | A skill step that did not fit | Change the skill | `KB/feedback/skill-backlog.md` |
-| Web kit bug or reusable variant | Kit backlog entry | `KB/feedback/kit-backlog.md` (`asta-studio-web:promote-to-kit`) |
+| Reusable web piece (section, form handler, pattern) | Reuse note or pattern | `KB/design/patterns/` or `KB/platforms/web/README.md` |
 | Design preference revealed | Update taste | `KB/design/taste.md` |
 | Something Anna learned | Level up | `KB/learning/concepts.md` |
 | Process too heavy or too light | Adjust lanes | `KB/constitution/work-lanes.md` |

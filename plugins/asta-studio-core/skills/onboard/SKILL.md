@@ -1,6 +1,6 @@
 ---
 name: onboard
-description: Interactive onboarding of Anna into the ASTA Studio workflow - checks the setup, interviews her to fill the knowledge base, moves her existing personal skills and repos (rules, agents, the web kit) into the studio structure, and ends with a first real task. Use when Anna says "онбординг", "давай онбординг", "onboard", "set me up", "налаштуй", when the session-start note says the knowledge base was not found, or when she wants to bring an existing project, skill, rules or agents into the studio. Can resume where it stopped.
+description: Interactive onboarding of Anna into the ASTA Studio workflow - checks the setup, interviews her to fill the knowledge base, moves her existing personal skills and repos (rules, agents) into the studio structure, and ends with a first real task. Use when Anna says "онбординг", "давай онбординг", "onboard", "set me up", "налаштуй", when the session-start note says the knowledge base was not found, or when she wants to bring an existing project, skill, rules or agents into the studio. Can resume where it stopped.
 ---
 
 # Onboard
@@ -24,7 +24,7 @@ Show the map: five parts, about 60–90 minutes in total, can be split across da
 | A | Setup check | 5 min |
 | B | Interview: fills the knowledge base | 30–40 min |
 | C | Your personal skills move into the marketplace | 15–20 min |
-| D | Your existing repos (the web kit) move to the studio structure | 15–20 min |
+| D | Your existing repos move to the studio structure | 15–20 min |
 | E | Everyday phrases and the first real task | 10 min |
 
 Ask: start from A and go in order (recommended), or pick a part.
@@ -63,7 +63,7 @@ Anna has skills of her own in claude.ai (for example "Anna design rules", "Figma
 
 ## Part D. Existing repos
 
-For each repo Anna names (start with `template-site-builder`):
+For each repo Anna names:
 
 1. Clone or open it; read `AGENTS.md`, `CLAUDE.md`, `docs/`, `.claude/agents/`, `.claude/skills/`. Use the `repo-scout` agent for large repos.
 2. Sort every piece and show the table before changing anything:
@@ -72,7 +72,7 @@ For each repo Anna names (start with `template-site-builder`):
    |--------|---------|---------|
    | Studio rule or fact | `KB/` page | "Working with Anna", cross-project lessons |
    | Generic procedure or agent | already in the plugins (name the replacement) or `KB/feedback/skill-backlog.md` | `checks-runner`, `pr-shepherd`, `code-reviewer` |
-   | Project-specific rule or agent | stays in the project repo | `block-builder`, the kit's feature-module rules |
+   | Project-specific rule or agent | stays in the project repo | a project's own build agent or module rules |
    | Stale or contradicted | delete after Anna's yes, or an open question | |
 
 3. After Anna agrees: write the KB updates, then open **one pull request** in the project repo that removes copied generic agents, replaces studio rules in its docs with a link to the KB, and adds to its `AGENTS.md`: "Studio rules: ASTA Studio knowledge base. Generic agents come from the `asta-studio-core` plugin." Explain what a pull request is in one sentence if `KB/learning/concepts.md` says `new`.
@@ -93,7 +93,7 @@ Show this cheat sheet and offer to pin it (it is also in the plugins README):
 | «збережи» / «синхронізуй все» | `save` / `sync` |
 | «новий клієнт» / «нова апка» | `client-kickoff` / `ios-setup` |
 
-Then ask which first real task to take (recommended first): a small change in a current project, the first iOS pilot, or the web kit engineering review (`KB/investigations/2026-11-web-kit-engineering-review.md`). Start it with `asta-studio-core:start`.
+Then ask which first real task to take (recommended first): a small change in a current project, the first iOS pilot, or an open item from `KB/decisions/` follow-ups. Start it with `asta-studio-core:start`.
 
 ## Finish
 

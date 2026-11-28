@@ -4,7 +4,7 @@ schema: asta-studio
 # Replace the placeholders; keep it short. Studio-wide rules live in the
 # ASTA Studio knowledge base and are not repeated here.
 context: |
-  Project: <name> (<ios | web kit>) by ASTA Studio (Anna).
+  Project: <name> (<ios | web>) by ASTA Studio (Anna).
   Platform and stack: <e.g. iOS 18+, SwiftUI, Xcode | Astro 7, Cloudflare Workers>.
   Audience: <who uses it>.
   Artifacts are written in English. Talk to Anna in Ukrainian or English, never Russian.
