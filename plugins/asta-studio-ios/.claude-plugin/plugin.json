@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "ASTA Studio iOS app workflow: project setup, simulator previews with screenshots, TestFlight and App Store release.",
   "author": {
-    "name": "ASTA Studio"
+    "name": "Anna Astakhova"
   },
   "repository": "https://github.com/anna-astakhov/asta-studio-ai-plugins",
   "keywords": ["ios", "swiftui", "xcode", "testflight"]

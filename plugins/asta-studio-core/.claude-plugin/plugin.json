@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "description": "ASTA Studio workflow for every project: onboarding, work lanes, explore, OpenSpec changes, build, finish, mentor explanations, git, KB upkeep, reflection, case studies, critics and helper agents.",
   "author": {
-    "name": "ASTA Studio"
+    "name": "Anna Astakhova"
   },
   "repository": "https://github.com/anna-astakhov/asta-studio-ai-plugins",
   "keywords": [
