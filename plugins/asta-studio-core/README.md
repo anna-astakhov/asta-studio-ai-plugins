@@ -25,7 +25,7 @@ See the [marketplace README](../../README.md) for the full setup.
 | `explain` | "Why?" / "Explain": deep explanation, recorded in `learning/` |
 | `save` | Save work to git and GitHub, with a one-line explanation |
 | `kb` | Read, update or audit the studio knowledge base |
-| `reflect` | After a milestone: what to improve in skills, KB or the kit |
+| `reflect` | After a milestone: what to improve in skills or the KB |
 | `case-study` | Draft a portfolio case study from the project's history |
 | `design-audit` | Check a Figma mockup or built UI against `KB/design/rules.md`; auto-fix or report |
 | `figma-components` | Build or audit Figma components: properties, variants, slots, icon sets |

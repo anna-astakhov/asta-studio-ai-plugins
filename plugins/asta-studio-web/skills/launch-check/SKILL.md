@@ -5,15 +5,16 @@ description: Run the launch checklist for a client website before and right afte
 
 # Launch check
 
-Two checklists, both apply: `KB/platforms/web/launch-checklist.md` (studio) and the kit's `docs/new-project.md` sections 6–9 (exact kit steps).
+Checklist: `KB/platforms/web/launch-checklist.md`. Defaults the site should have: `KB/platforms/web/README.md`. Project-specific steps: the client repo's `AGENTS.md` and `docs/`.
 
 ## Before the release tag
 
-1. `setup.json` has real values: production URL, site name, legal operator, analytics ids, form channels. No demo or `toConfirm` values remain (`grep -rn toConfirm apps/site`).
+1. Real values everywhere: production URL, site name, legal operator, analytics ids, form channels. No demo or `toConfirm` values remain (`grep -rn toConfirm src`).
 2. Required images, favicon and social image exist.
-3. The kit's checks pass (`checks-runner` agent).
+3. The repo's checks pass (`checks-runner` agent).
 4. `visual-checker` agent at 1440 / 768 / 390 px on the preview; fix blockers.
-5. List for Anna what only she can do (domain, DNS, token permission, secrets), with the kit runbook's exact clicks.
+5. `asta-studio-core:design-audit` on the preview; fix auto-fix items, list the rest.
+6. List for Anna what only she can do (domain, DNS, token permission, secrets), with exact clicks for the project's hosting (Cloudflare by default).
 
 ## After the release
 
@@ -21,7 +22,7 @@ Run what can be checked from the command line, and report each item as pass / fa
 
 - `curl -sI https://<host>` (200, HTTPS) and the other host variant (301 to the main one).
 - `curl -s https://<host>/robots.txt` and `/sitemap.xml`; no `noindex` in the home page HTML.
-- `/review` returns 404 in production.
+- Preview-only routes (if any) return 404 in production.
 - Privacy and imprint pages contain the real operator name.
 - Social meta tags (`og:title`, `og:description`, `og:image`) present.
 
@@ -29,7 +30,7 @@ Items Anna checks on her phone and desktop: form submissions per channel, consen
 
 ## Record
 
-Release tag, date and approved setup revision on the project card. Failures that came from the kit go to `KB/feedback/kit-backlog.md`.
+Release tag, date and where the approvals are recorded, on the project card. A failure worth preventing next time: note it via `asta-studio-core:reflect`.
 
 ## Done when
 

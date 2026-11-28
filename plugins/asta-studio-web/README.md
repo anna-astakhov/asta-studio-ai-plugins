@@ -1,6 +1,6 @@
 # asta-studio-web
 
-Client website workflow around the web kit [`template-site-builder`](https://github.com/anna-astakhov/template-site-builder). Install together with `asta-studio-core`.
+Client website workflow. Each site is its own repo built with the studio defaults (Astro, Cloudflare, OpenSpec) from the knowledge base page `platforms/web/README.md`. Install together with `asta-studio-core`.
 
 ## Install
 
@@ -11,17 +11,16 @@ Client website workflow around the web kit [`template-site-builder`](https://git
 
 See the [marketplace README](../../README.md) for the full setup.
 
-The kit's own docs (`AGENTS.md`, `docs/status.md`, `docs/new-project.md`, `docs/adr/`) are the source of truth for how the kit works. These skills add the studio steps around it and never repeat kit facts.
+The former web kit `template-site-builder` is retired (KB ADR 0002) and archived as a reference to borrow code from. These skills never repeat KB facts.
 
 ## Skills
 
 | Skill | Use when |
 |-------|----------|
-| `client-kickoff` | A new client: lead → brief and setup → repo from the kit |
+| `client-kickoff` | A new client: lead → brief → new repo with the web defaults |
 | `client-change` | The client wants something changed after a stage was approved |
 | `launch-check` | Before and right after a site goes live |
 | `handoff` | Closing a project: accounts, written handoff note, records |
-| `promote-to-kit` | A fix or a variant from a client project should go back into the kit |
 | `comments-harness` | Install click-to-fix visual comments in a project, or fix a broken install |
 
 ## Agents

@@ -5,11 +5,11 @@ description: Close a client website project - confirm account ownership, draft t
 
 # Handoff
 
-Follow `KB/runbooks/client-handoff.md` (studio checklist) together with the kit's `docs/new-project.md` section 10.
+Follow `KB/runbooks/client-handoff.md` (studio checklist) and any project-specific notes in the client repo's `docs/`.
 
 ## 1. Confirm the arrangement
 
-Ask Anna (if not on the project card): does Anna keep hosting and care, or is everything transferred? What is the warranty period?
+Read the project card: does Anna keep hosting and care, or is everything transferred? Warranty or support terms, if any, are on the card; if missing, ask Anna, never propose them.
 
 ## 2. Accounts
 
@@ -32,9 +32,9 @@ Give Anna the exact steps from the runbook (secrets recreated in the client's ac
 
 ## 5. Records and close
 
-- Project card: status `live` or `care`, release tag, date, approved setup revision, warranty end date.
-- Calendar reminder text for Anna: when the warranty ends, delete the preview resources (names from the kit runbook).
-- Offer `asta-studio-core:reflect` and `asta-studio-web:promote-to-kit` for anything reusable.
+- Project card: status `live` or `care`, release tag, date, where the approvals are recorded, warranty end date if one was agreed.
+- Calendar reminder text for Anna: when the agreed period ends, delete preview deployments the client no longer needs.
+- Offer `asta-studio-core:reflect` for anything reusable.
 
 ## Done when
 
