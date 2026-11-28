@@ -1,0 +1,30 @@
+{
+  "name": "asta-studio-ai-plugins",
+  "owner": {
+    "name": "ASTA Studio"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for ASTA Studio: spec-driven design and development of client websites and iOS apps",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "asta-studio-core",
+      "source": "./plugins/asta-studio-core",
+      "description": "Studio workflow for every project: onboarding, work lanes, explore, OpenSpec changes, build, finish, mentor explanations, git, KB upkeep, reflection, case studies, critics and helper agents.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "asta-studio-web",
+      "source": "./plugins/asta-studio-web",
+      "description": "Client website workflow around the web kit: kickoff, changes after approval, launch check, handoff, promoting work back into the kit.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "asta-studio-ios",
+      "source": "./plugins/asta-studio-ios",
+      "description": "iOS app workflow: project setup, simulator previews with screenshots, TestFlight and App Store release.",
+      "version": "0.1.0"
+    }
+  ]
+}
