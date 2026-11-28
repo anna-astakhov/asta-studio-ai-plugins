@@ -5,7 +5,7 @@ description: Read, update or audit the ASTA Studio knowledge base (the asta-stud
 
 # Knowledge base
 
-The KB path is printed at session start (default `~/Developer/asta-studio/asta-studio-knowledge-base`). Its `AGENTS.md` and `README.md` hold the rules; follow them.
+The KB path and version are printed at session start (default `~/Developer/asta-studio/asta-studio-knowledge-base`). The session-start hook already pulled the latest KB when it could; if it reported that it could not, read from the local copy and suggest `asta-studio-core:sync`. Its `AGENTS.md` and `README.md` hold the rules; follow them.
 
 ## Read
 

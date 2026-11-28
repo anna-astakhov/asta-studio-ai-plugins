@@ -45,5 +45,5 @@ See the [marketplace README](../../README.md) for the full setup.
 
 ## Other parts
 
-- `hooks/`: a SessionStart hook that adds a five-line studio reminder and the knowledge base path.
+- `hooks/`: a SessionStart hook that fast-forwards the knowledge base clone from GitHub (only a clean `main`, at most 5 s, never touches local work), then adds a five-line studio reminder with the knowledge base path and version.
 - `skills/spec/schema/asta-studio/`: the OpenSpec schema (proposal → direction → specs → design → tasks), copied into a project on first use.
