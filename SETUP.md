@@ -34,6 +34,7 @@ For each missing tool, ask, then install:
 1. `gh auth status`. If already signed in as `anna-astakhov`, skip to 3.
 2. Otherwise tell Anna a browser window will open; run `gh auth login --hostname github.com --git-protocol https --web`. Show her the one-time code from the output; she confirms in the browser.
 3. `gh auth setup-git` so git and Claude Code can read the private studio repos. Explain: this lets plugin updates download by themselves.
+4. Git identity: `git config --global user.name` and `git config --global user.email`. If either is empty, ask Anna which email to use (the GitHub account's email, or its `…@users.noreply.github.com` address to keep it private), then set `user.name "Anna Astakhova"` and that email. Explain: every commit records this name and email; without it git uses the Mac's host name.
 
 ## Step 3. Studio repositories
 
