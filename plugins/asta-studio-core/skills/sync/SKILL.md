@@ -18,7 +18,7 @@ Run `bash <studio>/asta-studio-ai-plugins/scripts/doctor.sh <studio>`. Show Anna
 For each repo, in this order:
 
 1. **Unsaved changes?** `git status --short`. Group the files by meaning and tell Anna in plain words what changed ("updated taste.md and added a project card"). Check nothing secret is included (see `asta-studio-core:save`).
-2. **Plugins repo only:** if any file under `plugins/` changed, the plugin version must be bumped before pushing, or nobody receives the change. Bump the patch version of each changed plugin in both its `plugin.json` and `.claude-plugin/marketplace.json`, then `claude plugin validate .`. Fix errors before continuing.
+2. **Plugins repo only:** if any file under `plugins/` changed, the plugin version must be bumped before pushing, or nobody receives the change. Bump the patch version of each changed plugin in both its `plugin.json` and `.claude-plugin/marketplace.json`, then run `claude plugin validate .` and `python3 scripts/check-versions.py` (compares with `origin/main`). Fix errors before continuing; GitHub runs the same check on every push.
 3. **Commit** with a Conventional Commit, lowercase subject, one commit per topic (`docs(design): record typography preferences`, `fix(core): clarify sync steps`). Changes in the KB that need Anna's review (new ADR, constitution) go to a branch and a pull request instead; give her the link.
 4. **Pull** `git pull --rebase`. If there is a conflict: stop, show both versions of the conflicting lines in plain words, ask which to keep, resolve, continue. Never guess.
 5. **Push** `git push`. One line to Anna: "Збережено в GitHub: <repo>, <n> коміт(и)".

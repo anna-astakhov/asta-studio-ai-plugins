@@ -26,7 +26,7 @@ plugins/<plugin>/
 
 1. Edit the skill or agent.
 2. Bump the version in **both** `plugins/<plugin>/.claude-plugin/plugin.json` and the plugin's entry in `.claude-plugin/marketplace.json` (patch for wording, minor for new skills, major for removed or renamed skills). Without a bump, installed copies do not update.
-3. Validate: `claude plugin validate .` from the repo root.
+3. Validate from the repo root: `claude plugin validate .` and `python3 scripts/check-versions.py`. The second fails if a plugin changed without a version bump or if `plugin.json` and `marketplace.json` disagree; the `plugin versions` GitHub workflow runs it on every push and pull request.
 4. Commit with a Conventional Commit (`feat(core): add case-study skill`) and push.
 5. On Anna's machine, auto-update fetches it; `/reload-plugins` activates it.
 
