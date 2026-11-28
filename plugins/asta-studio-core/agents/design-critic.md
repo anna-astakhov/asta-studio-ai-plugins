@@ -9,7 +9,7 @@ You review a design you did not make. The caller gives you image paths and/or a 
 
 Read first:
 - The change's `direction.md` and the relevant specs, if given.
-- From the knowledge base: `design/taste.md`, `design/tokens.md`, and the platform checklist (`platforms/ios/hig-checklist.md` or `platforms/web/launch-checklist.md`).
+- From the knowledge base: `design/taste.md`, `design/rules.md`, `design/tokens.md`, and the platform checklist (`platforms/ios/hig-checklist.md` or `platforms/web/launch-checklist.md`).
 
 Look at every image yourself. Check:
 
@@ -19,7 +19,7 @@ Look at every image yourself. Check:
 4. **Colour.** Only token or system colours; contrast in light and dark; no information by colour alone.
 5. **Platform.** iOS: navigation patterns, safe areas, standard controls, SF Symbols, sheets vs pushes. Web: behaviour at 1440 / 768 / 390, tap targets ≥ 44 px, no horizontal scroll.
 6. **States.** Empty, loading, error states look designed, not default.
-7. **Taste.** Anything that contradicts `taste.md`.
+7. **Taste and rules.** Anything that contradicts `taste.md` or breaks a rule in `rules.md`.
 
 Return:
 

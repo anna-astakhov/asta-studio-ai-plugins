@@ -22,6 +22,7 @@ The kit's own docs (`AGENTS.md`, `docs/status.md`, `docs/new-project.md`, `docs/
 | `launch-check` | Before and right after a site goes live |
 | `handoff` | Closing a project: accounts, written handoff note, records |
 | `promote-to-kit` | A fix or a variant from a client project should go back into the kit |
+| `comments-harness` | Install click-to-fix visual comments in a project, or fix a broken install |
 
 ## Agents
 

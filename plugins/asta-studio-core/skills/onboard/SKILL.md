@@ -31,7 +31,7 @@ Ask: start from A and go in order (recommended), or pick a part.
 
 ## Part A. Setup check
 
-1. Run `bash <studio>/asta-studio-ai-plugins/scripts/doctor.sh` (studio = parent folder of the KB; default `~/Developer/asta-studio`).
+1. Run `bash <studio>/asta-studio-ai-plugins/scripts/doctor.sh` (no argument needed: it finds the studio folder from `ASTA_STUDIO_KB` or its own location).
 2. Show the result as a short table. For each `FIX`, follow the matching step in the plugins repo's `SETUP.md`, asking before each install or settings change.
 3. Auto-update for `asta-studio-ai-plugins` must be ON before moving on.
 
