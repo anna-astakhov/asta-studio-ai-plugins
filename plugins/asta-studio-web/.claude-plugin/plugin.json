@@ -1,6 +1,6 @@
 {
   "name": "asta-studio-web",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ASTA Studio client website workflow around the web kit (template-site-builder): kickoff, changes after approval, launch check, handoff, promoting work back into the kit.",
   "author": {
     "name": "ASTA Studio"

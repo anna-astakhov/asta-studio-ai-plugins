@@ -3,9 +3,17 @@
 # Prints one line per check: OK, FIX (needs action) or INFO. Changes nothing
 # except running `git fetch` in the studio repos to compare with GitHub.
 #
-# Usage: bash doctor.sh [studio-folder]   (default: ~/Developer/asta-studio)
+# Usage: bash doctor.sh [studio-folder]
+# Default studio folder: the parent of $ASTA_STUDIO_KB if set, otherwise the
+# folder that holds this plugins repo clone.
 
-studio="${1:-$HOME/Developer/asta-studio}"
+if [ -n "${1:-}" ]; then
+  studio="$1"
+elif [ -n "${ASTA_STUDIO_KB:-}" ]; then
+  studio="$(dirname "$ASTA_STUDIO_KB")"
+else
+  studio="$(cd "$(dirname "$0")/../.." && pwd)"
+fi
 kb="${ASTA_STUDIO_KB:-$studio/asta-studio-knowledge-base}"
 plugins_repo="$studio/asta-studio-ai-plugins"
 market="asta-studio-ai-plugins"

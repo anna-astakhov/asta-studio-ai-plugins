@@ -16,12 +16,13 @@ description: Implement an agreed OpenSpec change task group by task group, showi
 
 For the next unfinished group in `tasks.md`:
 
-1. Implement the tasks. Keep to the specs; reuse existing components and tokens; no new runtime dependency without asking.
+1. Implement the tasks. Keep to the specs; reuse existing components and tokens; follow `KB/design/rules.md` for anything visual; no new runtime dependency without asking.
 2. Mark each finished task `- [x]` in `tasks.md`.
 3. Run the repo's checks for what changed (commands from `AGENTS.md`; for a larger change delegate to the `checks-runner` agent).
 4. Show the visible result:
    - iOS: `asta-studio-ios:ios-preview` (screenshots light, dark, largest Dynamic Type).
    - Web: dev preview and screenshots at 1440 / 768 / 390 px (`visual-checker` agent from `asta-studio-web` if installed).
+   - Run `asta-studio-core:design-audit` on what changed visually before showing it.
 5. Commit: `feat(<area>): <what the group delivers>`.
 6. Stop and ask Anna for feedback on what she sees. Apply small feedback now; anything new goes to step 2.
 
