@@ -1,0 +1,21 @@
+schema: asta-studio
+
+# Project context: constraints an agent cannot infer from the code.
+# Replace the placeholders; keep it short. Studio-wide rules live in the
+# ASTA Studio knowledge base and are not repeated here.
+context: |
+  Project: <name> (<ios | web kit>) by ASTA Studio (Anna).
+  Platform and stack: <e.g. iOS 18+, SwiftUI, Xcode | Astro 7, Cloudflare Workers>.
+  Audience: <who uses it>.
+  Artifacts are written in English. Talk to Anna in Ukrainian or English, never Russian.
+  Write for a designer who builds: plain English, a short reason for each decision.
+  Simplicity first: name the simplest version; no speculative options.
+
+rules:
+  proposal:
+    - Include "Out of scope" and "Simplest version".
+  specs:
+    - Cover empty, loading, error and success states for every screen.
+    - Include accessibility scenarios (iOS Dynamic Type and VoiceOver; web keyboard and contrast).
+  tasks:
+    - Each task group ends with something Anna can see (simulator or browser screenshot).

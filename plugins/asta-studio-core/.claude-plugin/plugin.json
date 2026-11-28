@@ -1,0 +1,10 @@
+{
+  "name": "asta-studio-core",
+  "version": "0.1.0",
+  "description": "ASTA Studio workflow for every project: onboarding, work lanes, explore, OpenSpec changes, build, finish, mentor explanations, git, KB upkeep, reflection, case studies, critics and helper agents.",
+  "author": {
+    "name": "ASTA Studio"
+  },
+  "repository": "https://github.com/anna-astakhov/asta-studio-ai-plugins",
+  "keywords": ["spec-driven", "openspec", "design", "studio"]
+}
