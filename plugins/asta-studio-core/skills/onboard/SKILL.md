@@ -63,7 +63,7 @@ Anna has skills of her own in claude.ai (for example "Anna design rules", "Figma
 
 ## Part D. Existing repos
 
-For each repo Anna names:
+For each repo Anna names. If the audit shows the repo needs a rebuild (structure, architecture, specs), not only moving rules and agents, switch to `asta-studio-core:migrate` for that repo.
 
 1. Clone or open it; read `AGENTS.md`, `CLAUDE.md`, `docs/`, `.claude/agents/`, `.claude/skills/`. Use the `repo-scout` agent for large repos.
 2. Sort every piece and show the table before changing anything:

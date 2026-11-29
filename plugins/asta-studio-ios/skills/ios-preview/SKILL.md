@@ -9,6 +9,7 @@ This skill's folder has `preview.sh`, which builds, installs, launches and scree
 
 ## 1. Find the build settings
 
+- If the repo's `AGENTS.md` names its own screenshot command (for example Lehit's `tools/screens.sh <state>`, which opens any state with launch arguments), use that command instead of `preview.sh` for the screens it covers, then add the dark and largest-text shots it does not take.
 - Scheme: from the repo's `AGENTS.md`, else `xcodebuild -list`.
 - Device: from `AGENTS.md`, else `iPhone 16` if available (`xcrun simctl list devices available`).
 - Screens beyond the first one: the app opens on its first screen. To capture another screen, prefer a launch argument or a debug deep link that the app already supports; if none exists, propose adding a small debug-only launch argument as a task in the current change, rather than clicking through the UI by hand.
