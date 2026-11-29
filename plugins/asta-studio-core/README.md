@@ -16,6 +16,7 @@ See the [marketplace README](../../README.md) for the full setup.
 | Skill | Use when |
 |-------|----------|
 | `onboard` | Interactive onboarding: setup check, interview, moving personal skills and repos into the studio |
+| `migrate` | Rebuild an existing repo onto the studio structure: audit, decisions, baseline specs, one migration branch, merge |
 | `sync` | Save and push everything, pull the latest, keep plugin auto-update on and plugins current |
 | `start` | Not sure where to begin; picks the work lane |
 | `explore` | No clear picture yet; several versions; sorting references; Mobbin research |
