@@ -13,11 +13,12 @@ For a whole existing repo. A single refactor is a normal change (`spec` → `bui
 2. Measure, do not guess: files and lines per folder, test counts and run time, files over ~300 lines, targets and platforms, language mode, CI, git branches.
 3. Compare with the studio defaults: `KB/decisions/` (architecture, persistence, minimum version), `KB/constitution/conventions.md`, `KB/design/rules.md`, the platform page.
 4. Write two lists: **what is sound and stays** (with evidence) and **what needs work** (problem → why it matters). Keep working code that has tests; a rewrite must earn its place.
+5. Sort the product into **stable** and **changeable** parts. For an app still in development, ask Anna which parts will change (usually the mechanics and custom visuals; the system design and the user's data usually stay). The target architecture keeps the stable part (the user's data, its history, reference data, capture) apart from each changeable mechanic, so a mechanic can be changed, reset or deleted without touching the data that must survive. Mechanics refer to that data by ID, keep their own state where a reset cannot reach it, and get short specs and edge tests instead of detailed ones.
 
 ## 2. Decide with Anna
 
 - Ask only what is hers to decide (what users see, money, accounts, irreversible steps, contradictions between the repo and the KB), at most 4 questions in one AskUserQuestion call, recommended option first, each option saying what changes for the product.
-- Usual questions: rebuild in place on a migration branch or a new repo; platforms or features to drop; moving fully to the studio workflow; where CI runs.
+- Usual questions: rebuild in place on a migration branch or a new repo; platforms or features to drop; moving fully to the studio workflow; where CI runs; which parts will change; which data must always survive and which may reset; whether new mechanics wait for the new structure.
 - Technical choices (layout, module names, test strategy) are Claude's: decide and say why in one line.
 
 ## 3. Write the plan into the KB
@@ -29,12 +30,13 @@ For a whole existing repo. A single refactor is a normal change (`spec` → `bui
 Each step is one OpenSpec change on `change/<name>`, with a pull request into `migration/<name>`. The app works after every step.
 
 1. **Adopt the workflow** (`skip_specs`): English `AGENTS.md` (key decisions with their checks, commands, structure), `CLAUDE.md` → `See @AGENTS.md`, OpenSpec init (`spec` step 0), retire project agents that the plugins replace, CI and branch protection.
-2. **Baseline specs**: turn the existing behaviour docs into `openspec/specs/<capability>/spec.md` as the product is today (requirements, scenarios, states). Each scenario names the test that guards it or is marked untested. Remove the old docs once moved; open questions stay in one file.
+2. **Baseline specs**: turn the existing behaviour docs into `openspec/specs/<capability>/spec.md` as the product is today (requirements, scenarios, states): complete for the stable part, short and marked "expected to change" for mechanics. Each scenario names the test that guards it or is marked untested. Remove the old docs once moved; open questions stay in one file.
 3. **Remove what was decided to go**, as its own change with REMOVED requirements.
 4. **Restructure** folders and packages to the target layout with no behaviour change; update every script path.
-5. **Move logic out of views and god objects**, one feature group per change, with tests landing in the same change.
-6. **Test audit**: every test maps to a scenario; duplicates and tests of deleted code go; gaps are filled. Fewer, meaningful tests beat a large count.
-7. **Merge**: full check, screenshots of every state on `main` and on the branch side by side, a backup of user data on devices, Anna's own pass, then one pull request into `main`.
+5. **Separate stored data** when the user's data and mechanic state are woven together: a versioned migration, tested on a copy of real data, with a backup first. This is the only step that changes stored data.
+6. **Move logic out of views and god objects**, one feature group per change, with tests landing in the same change. Mechanics move as they are; new mechanics come after the merge.
+7. **Test audit**: every test maps to a scenario; duplicates and tests of deleted code go; gaps are filled. Fewer, meaningful tests beat a large count.
+8. **Merge**: full check, screenshots of every state on `main` and on the branch side by side, a backup of user data on devices, Anna's own pass, then one pull request into `main`.
 
 Rules while it runs: new feature work waits or lands on the migration branch; an urgent fix on `main` is merged into the branch the same day; history is never rewritten.
 
