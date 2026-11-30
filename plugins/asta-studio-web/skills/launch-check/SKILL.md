@@ -5,7 +5,7 @@ description: Run the launch checklist for a client website before and right afte
 
 # Launch check
 
-Checklist: `KB/platforms/web/launch-checklist.md`. Defaults the site should have: `KB/platforms/web/README.md`. Project-specific steps: the client repo's `AGENTS.md` and `docs/`.
+Checklist: `KB/platforms/web/launch-checklist.md`. Defaults the site should have: `KB/platforms/web/README.md`. SEO and GEO standard, including the AI search bot names: `KB/platforms/web/seo-geo.md`. Project-specific steps: the client repo's `AGENTS.md` and `docs/`.
 
 ## Before the release tag
 
@@ -22,11 +22,18 @@ Run what can be checked from the command line, and report each item as pass / fa
 
 - `curl -sI https://<host>` (200, HTTPS) and the other host variant (301 to the main one).
 - `curl -s https://<host>/robots.txt` and `/sitemap.xml`; no `noindex` in the home page HTML.
+- `robots.txt` blocks none of the search and user bots listed in `seo-geo.md` (no `Disallow: /` under their `User-agent`, nor under `*`).
+- For each page in the sitemap: `<link rel="canonical">` points to itself on the production host; `<title>` and `<meta name="description">` exist and are unique; exactly one `<h1>`.
+- Every `<script type="application/ld+json">` parses as JSON (`python3 -c 'import json,sys; json.load(sys.stdin)'`) and has an `Organization` or `LocalBusiness` node.
+- `curl -s -o /dev/null -w '%{http_code}' https://<host>/llms.txt` is 200; a random path returns 404.
+- A preview URL sends `X-Robots-Tag: noindex` (`curl -sI`).
 - Preview-only routes (if any) return 404 in production.
 - Privacy and imprint pages contain the real operator name.
 - Social meta tags (`og:title`, `og:description`, `og:image`) present.
 
 Items Anna checks on her phone and desktop: form submissions per channel, consent banner behaviour, analytics realtime, menu and anchors, PageSpeed Insights mobile scores.
+
+Items Anna sets up with Claude's exact clicks (section "Analytics" of `seo-geo.md`): Rich Results Test on the home page, Cloudflare bot and AI crawler settings, Search Console and Bing Webmaster Tools with the sitemap, GA4 key event for the form and the "AI assistants" channel group. Then Claude runs the first GEO check and writes the baseline into the client repo `docs/seo.md`.
 
 ## Record
 
