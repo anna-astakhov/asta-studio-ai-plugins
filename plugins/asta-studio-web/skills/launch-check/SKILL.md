@@ -22,7 +22,7 @@ Run what can be checked from the command line, and report each item as pass / fa
 
 - `curl -sI https://<host>` (200, HTTPS) and the other host variant (301 to the main one).
 - `curl -s https://<host>/robots.txt` and `/sitemap.xml`; no `noindex` in the home page HTML.
-- `robots.txt` blocks none of the search and user bots listed in `seo-geo.md` (no `Disallow: /` under their `User-agent`, nor under `*`).
+- `robots.txt` blocks none of the AI bots listed in `seo-geo.md`, search or training (no `Disallow: /` under their `User-agent`, nor under `*`), unless the client repo records an exception.
 - For each page in the sitemap: `<link rel="canonical">` points to itself on the production host; `<title>` and `<meta name="description">` exist and are unique; exactly one `<h1>`.
 - Every `<script type="application/ld+json">` parses as JSON (`python3 -c 'import json,sys; json.load(sys.stdin)'`) and has an `Organization` or `LocalBusiness` node.
 - `curl -s -o /dev/null -w '%{http_code}' https://<host>/llms.txt` is 200; a random path returns 404.
