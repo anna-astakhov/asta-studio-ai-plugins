@@ -35,7 +35,7 @@ Ask yourself each question; write only real changes, through `asta-studio-core:k
 
 ## 5. Reflect (offer, do not force)
 
-Offer `asta-studio-core:reflect` in one line. For portfolio projects, mention that this change's `direction.md` and screenshots are ready for `asta-studio-core:case-study`.
+Offer `asta-studio-core:reflect` in one line. If Anna plans a case study for this project, mention that this change's `direction.md` and screenshots are ready for `asta-studio-core:case-study`.
 
 ## Done when
 

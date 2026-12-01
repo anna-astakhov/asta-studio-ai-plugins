@@ -17,7 +17,7 @@ The KB path and version are printed at session start (default `~/Developer/asta-
 1. `git -C <KB> pull --rebase` first.
 2. Find the single page where the fact belongs ("one fact, one place"). If the fact exists elsewhere, replace the copy with a link.
 3. Edit. Update the doc header: `Last reviewed: <today>`. Keep `Status: draft` unless Anna reviewed it.
-4. Update index tables if a file was added (projects, decisions, investigations, portfolio, patterns, references).
+4. Update index tables if a file was added (projects, decisions, investigations, patterns, references).
 5. Show Anna a 1–3 line summary of the change.
 6. Commit and push:
    - Small fact fix: straight to `main`, e.g. `docs(design): add preferred heading fonts`.
