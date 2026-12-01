@@ -18,7 +18,7 @@
       "name": "asta-studio-web",
       "source": "./plugins/asta-studio-web",
       "description": "Client website workflow: kickoff with the studio web defaults, changes after approval, launch check, handoff, click-to-fix visual comments.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "name": "asta-studio-ios",

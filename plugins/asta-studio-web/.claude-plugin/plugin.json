@@ -1,6 +1,6 @@
 {
   "name": "asta-studio-web",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "ASTA Studio client website workflow: kickoff with the studio web defaults (Astro, Cloudflare, OpenSpec), changes after approval, launch check, handoff, click-to-fix visual comments.",
   "author": {
     "name": "Anna Astakhova"
