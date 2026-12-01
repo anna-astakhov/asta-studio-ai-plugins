@@ -1,6 +1,6 @@
 {
   "name": "asta-studio-ios",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "ASTA Studio iOS app workflow: project setup, simulator previews with screenshots, TestFlight and App Store release.",
   "author": {
     "name": "Anna Astakhova"

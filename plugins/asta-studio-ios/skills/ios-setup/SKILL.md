@@ -26,20 +26,26 @@ In the new repo:
 - `README.md`: one paragraph for people, how to open and run.
 - Verify the build: `xcodebuild -list`, then `asta-studio-ios:ios-preview`.
 - OpenSpec: run step 0 of `asta-studio-core:spec` (init with the `asta-studio` schema, fill `config.yaml` context from the brief).
+- Checks (`KB/decisions/0008-ios-ci-self-hosted.md`): `tools/check.sh` (key-decision greps → core tests → iOS build → UI states; `--quick`, `--changed`, `--ui`, UI tests on one simulator), `.githooks/pre-commit` running `--quick` (`git config core.hooksPath .githooks`), `.github/workflows/checks.yml` on `[self-hosted, macOS]` running `--changed`. Copy Lehit's and trim.
+- If the mechanics are still open, lay out the package per `KB/decisions/0007-ios-library-and-mechanics.md`: a library core module, one module per mechanic, a store module; two stores, mechanics refer to library records by ID.
 - Commit: `chore: set up project with studio docs and openspec`.
 
 ## 4. GitHub (Anna + Claude)
 
 Anna creates an empty repository on github.com (private; no README). Claude adds the remote and pushes (`asta-studio-core:save`).
 
-## 5. Register
+## 5. CI runner (Anna)
+
+Guide Anna through `KB/runbooks/github-self-hosted-runner-mac.md` (she pastes the token only into Terminal), then install the nightly full gate.
+
+## 6. Register
 
 Project card `KB/projects/<repo>.md` (type `own-product`, platform `ios`, status `active`) and the registry row, via `asta-studio-core:kb`.
 
-## 6. First change
+## 7. First change
 
-The core flow becomes the first change: `asta-studio-core:explore` → `asta-studio-core:spec`. The open decisions from `KB/platforms/ios/README.md` (minimum iOS version, architecture, persistence) are made in this change's `design.md` and recorded as ADRs in the KB so the next app starts from them.
+The core flow becomes the first change: `asta-studio-core:explore` → `asta-studio-core:spec`. Start from the decided defaults in `KB/platforms/ios/README.md`; anything still open there is decided in this change's `design.md` and recorded as an ADR in the KB.
 
 ## Done when
 
-- [ ] App builds and the first screenshot was shown; repo pushed; card exists; first change started.
+- [ ] App builds and the first screenshot was shown; repo pushed; a PR shows a green `checks` run; card exists; first change started.
