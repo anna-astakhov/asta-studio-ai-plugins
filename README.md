@@ -50,7 +50,7 @@ Skills trigger from a plain request in Ukrainian or English; the explicit form i
 | `kb` | Read, update or audit the knowledge base |
 | `explain` | Explain a concept in depth and record it in the learning log |
 | `reflect` | After a milestone, propose improvements to skills or the knowledge base |
-| `case-study` | Draft a portfolio case study from a project's recorded history |
+| `case-study` | Draft a case study in the project repo from its recorded history |
 | `onboard` | Set up the workflow and move existing skills, rules and repositories into it |
 
 Agents: `spec-critic`, `design-critic`, `code-reviewer`, `repo-scout`, `checks-runner`, `pr-shepherd`, `docs-sync`, `test-writer`.

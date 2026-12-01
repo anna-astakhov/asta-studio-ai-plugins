@@ -30,7 +30,7 @@ In the new repo:
 
 ## 4. GitHub (Anna + Claude)
 
-Anna creates an empty repository on github.com (private, or public if the code is part of the portfolio; no README). Claude adds the remote and pushes (`asta-studio-core:save`).
+Anna creates an empty repository on github.com (private; no README). Claude adds the remote and pushes (`asta-studio-core:save`).
 
 ## 5. Register
 

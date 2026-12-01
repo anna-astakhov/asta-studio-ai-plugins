@@ -30,7 +30,7 @@ In English (and other store languages if Anna wants; never Russian): name, subti
 
 ## 5. After the decision
 
-- Approved: project card gets version, date and App Store link; save screenshots and a short recording to `docs/portfolio/`; offer `asta-studio-core:case-study`.
+- Approved: project card gets version, date and App Store link; save screenshots and a short recording to `docs/case-study/`; offer `asta-studio-core:case-study`.
 - Rejected: copy the guideline number and reason into `KB/platforms/ios/release-checklist.md` (open questions → known rejection reasons), propose the fix as a quick fix or a change, then resubmit.
 
 ## Done when

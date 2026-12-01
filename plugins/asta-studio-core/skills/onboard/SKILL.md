@@ -10,7 +10,7 @@ description: Interactive onboarding of Anna into the ASTA Studio workflow - chec
 - Talk to Anna in Ukrainian (English if she writes in English), never Russian. Files are written in English.
 - **Interactive, one step at a time.** Use the question tool (AskUserQuestion) for every choice: 2–4 options, the recommended one first, examples she can react to instead of blank questions. Free-text questions only when options make no sense (e.g. "name three apps you admire").
 - Before each part: one or two sentences on what it does and why it helps her. After each part: a 3-line summary of what was written and where.
-- Keep a progress line at the top of each message: `Онбординг: ✅ перевірка · ▶ інтерв'ю (3/7) · ☐ скіли · ☐ репо · ☐ перша задача`.
+- Keep a progress line at the top of each message: `Онбординг: ✅ перевірка · ▶ інтерв'ю (3/6) · ☐ скіли · ☐ репо · ☐ перша задача`.
 - Anna can stop any time ("пауза"). Save what is done (`asta-studio-core:sync`). To resume, find what is still `Not yet documented` in the KB and continue from there; no separate state file.
 - Never invent answers. If Anna does not know yet, leave `Not yet documented` with the open question.
 - Below, `KB/` is the studio knowledge base.
@@ -44,8 +44,7 @@ One topic at a time, at most 3 questions per message. After each topic, write th
 3. **Taste** → `KB/design/taste.md`: three apps or sites she admires and what exactly in each; one recent design she is proud of and why; what she avoids; preferred type and colour directions (offer examples as options). Offer to turn admired items into entries in `KB/design/references/`.
 4. **Projects** → one card per real project in `KB/projects/` from `_template.md`, plus the registry row: client sites, iOS apps, ideas. Repo names, status, links. No client personal data.
 5. **iOS** → `KB/platforms/ios/README.md`: Apple Developer account holder, Xcode version (`xcodebuild -version`), apps already started. Architecture decisions wait for the first pilot.
-6. **Portfolio** → `KB/studio/portfolio-strategy.md`: where the portfolio lives, whether client work may be shown.
-7. **What she knows** → `KB/learning/concepts.md`: show the table, let her correct levels with options (new / familiar / confident), add concepts she names. Explain that this controls how much Claude explains.
+6. **What she knows** → `KB/learning/concepts.md`: show the table, let her correct levels with options (new / familiar / confident), add concepts she names. Explain that this controls how much Claude explains.
 
 ## Part C. Personal skills
 

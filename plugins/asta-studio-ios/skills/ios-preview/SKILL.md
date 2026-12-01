@@ -20,7 +20,7 @@ This skill's folder has `preview.sh`, which builds, installs, launches and scree
 bash "<this skill folder>/preview.sh" --scheme <Scheme> --out docs/screenshots/<change-or-topic> [--device "<name>"]
 ```
 
-`build/` and the screenshots folder: make sure `build/` is in `.gitignore`. Screenshots worth keeping for the case study go to `docs/portfolio/`; others are working files (ask before committing them).
+`build/` and the screenshots folder: make sure `build/` is in `.gitignore`. Screenshots worth keeping for a case study go to `docs/case-study/`; others are working files (ask before committing them).
 
 If the build fails, show the first real error (file, line, message), not the whole log, and fix or explain it. If the same error persists after two attempts, stop and explain.
 
